@@ -1,7 +1,7 @@
-# BruteShield — Brute Force Attack Detection Tool
+# Uthera Nexus — Brute Force Defense Tool
 ## 🛡️ Professional Cybersecurity Dashboard
 
-A production-ready, full-stack brute force detection system with AI-enhanced anomaly scoring, real-time monitoring, and a stunning cybersecurity dashboard.
+A production-ready, full-stack brute force detection system with adaptive anomaly scoring, real-time monitoring, and a futuristic command dashboard.
 
 ---
 
@@ -135,4 +135,4 @@ Tune in the **Configuration** tab in the dashboard, or via API:
 
 ---
 
-*Built for educational and defensive cybersecurity purposes.*
+*Built for educational and defensive security operations purposes.*

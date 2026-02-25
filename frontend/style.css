@@ -1,18 +1,18 @@
 /* ===================================================
-   BruteShield — Cybersecurity Dashboard Stylesheet
+   Uthera Nexus — Intrusion Dashboard Stylesheet
    Dark neon theme with glassmorphism & animations
    =================================================== */
 
 /* ── CSS Variables ───────────────────────────────── */
 :root {
-  --bg-primary:    #080c14;
-  --bg-secondary:  #0d1321;
-  --bg-tertiary:   #111827;
-  --bg-card:       rgba(17, 24, 39, 0.85);
-  --bg-card-hover: rgba(22, 31, 50, 0.95);
+  --bg-primary:    #060910;
+  --bg-secondary:  #0b1120;
+  --bg-tertiary:   #111a2b;
+  --bg-card:       rgba(14, 22, 37, 0.82);
+  --bg-card-hover: rgba(20, 31, 49, 0.95);
 
-  --neon-blue:     #00d4ff;
-  --neon-green:    #00ff88;
+  --neon-blue:     #39b8ff;
+  --neon-green:    #53f8bf;
   --neon-red:      #ff3860;
   --neon-orange:   #ff8c00;
   --neon-purple:   #a855f7;
@@ -22,8 +22,8 @@
   --text-secondary:#94a3b8;
   --text-muted:    #475569;
 
-  --border:        rgba(0, 212, 255, 0.12);
-  --border-bright: rgba(0, 212, 255, 0.35);
+  --border:        rgba(57, 184, 255, 0.16);
+  --border-bright: rgba(112, 196, 255, 0.42);
 
   --sidebar-w:     240px;
   --topbar-h:      60px;
@@ -60,9 +60,21 @@ body {
   line-height: 1.6;
 }
 
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 10% 12%, rgba(57,184,255,0.18), transparent 32%),
+    radial-gradient(circle at 82% 18%, rgba(168,85,247,0.16), transparent 30%),
+    linear-gradient(130deg, rgba(83,248,191,0.06), transparent 45%);
+  z-index: -1;
+}
+
 /* ── Scrollbar ───────────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
-::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-track { background: linear-gradient(180deg, rgba(11,17,32,0.96), rgba(8,13,24,0.96)); }
 ::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 99px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--neon-blue); }
 
@@ -119,10 +131,11 @@ body {
 .logo-shield {
   width: 72px; height: 72px;
   background: linear-gradient(135deg, var(--neon-blue), #0070ff);
-  border-radius: 20px;
+  clip-path: polygon(20% 0%, 80% 0%, 100% 35%, 80% 100%, 20% 100%, 0% 35%);
   display: flex; align-items: center; justify-content: center;
   margin: 0 auto 16px;
-  font-size: 32px; color: #fff;
+  font-size: 30px; color: #fff;
+  border: 1px solid rgba(255,255,255,0.35);
   box-shadow: var(--shadow-glow-blue);
   animation: shieldPulse 3s ease-in-out infinite;
 }
@@ -338,7 +351,7 @@ body {
 /* ── Top Bar ─────────────────────────────────────── */
 .topbar {
   height: var(--topbar-h);
-  background: rgba(13, 19, 33, 0.9);
+  background: rgba(10, 17, 30, 0.78);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border);
   display: flex; align-items: center;
@@ -429,7 +442,7 @@ body {
 }
 
 .metric-card {
-  background: var(--bg-card);
+  background: linear-gradient(150deg, rgba(16,24,40,0.88), rgba(12,19,31,0.82));
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
@@ -499,7 +512,7 @@ body {
 }
 
 .chart-card {
-  background: var(--bg-card);
+  background: linear-gradient(160deg, rgba(16,24,40,0.88), rgba(12,19,31,0.82));
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
@@ -558,7 +571,7 @@ body {
    PANEL
    ─────────────────────────────────────────────────── */
 .panel {
-  background: var(--bg-card);
+  background: linear-gradient(160deg, rgba(16,24,40,0.88), rgba(12,19,31,0.82));
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;

@@ -1,5 +1,5 @@
 """
-FastAPI Backend - Brute Force Detection Tool
+FastAPI Backend - Uthera Nexus Defense Tool
 =============================================
 Provides:
   - JWT Admin Authentication
@@ -119,8 +119,8 @@ async def lifespan(app: FastAPI):
 # FastAPI App
 # ─────────────────────────────────────────────────────
 app = FastAPI(
-    title="Brute Force Detection API",
-    description="Real-time brute force attack detection with ML-based anomaly scoring.",
+    title="Uthera Nexus API",
+    description="Real-time brute force attack detection with anomaly scoring and live telemetry.",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -233,7 +233,7 @@ async def serve_frontend():
     index_path = os.path.join(STATIC_DIR, "index.html")
     if os.path.exists(index_path):
         return FileResponse(index_path)
-    return JSONResponse({"message": "Brute Force Detection API running. See /docs for API."})
+    return JSONResponse({"message": "Uthera Nexus API running. See /docs for API."})
 
 
 # ── Auth ────────────────────────────────────────────

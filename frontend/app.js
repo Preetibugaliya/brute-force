@@ -1,5 +1,5 @@
 /**
- * BruteShield — Frontend Application Logic
+ * Uthera Nexus — Frontend Application Logic
  * ==========================================
  * Handles:
  *  - JWT Authentication flow
@@ -756,7 +756,7 @@ function renderDashboardAlerts(alerts) {
 function renderAlertsFull() {
     const el = document.getElementById('alerts-container');
     if (!state.alerts || state.alerts.length === 0) {
-        el.innerHTML = '<div class="empty-state"><i class="fas fa-shield-halved"></i> System is monitoring... No alerts yet.</div>';
+        el.innerHTML = '<div class="empty-state"><i class="fas fa-compass-drafting"></i> Perimeter is stable... no active alerts.</div>';
         return;
     }
     el.innerHTML = state.alerts.map(a => {
